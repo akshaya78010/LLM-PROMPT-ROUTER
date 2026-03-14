@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  prompt-router:
+    build: .
+    volumes:
+      - .:/app
+      - /app/node_modules
+    env_file:
+      - .env
+    stdin_open: true
+    tty: true
